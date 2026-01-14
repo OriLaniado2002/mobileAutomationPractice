@@ -15,6 +15,7 @@ public abstract class BaseCommon
     protected SplashPromotionActions splashPromotionActions;
     protected WelcomePageActions welcomePageActions;
     protected HomePageActions homePageActions;
+    protected MenuPageActions menuPageActions;
 
     [OneTimeSetUp]
     public void OneTimeSetUp()
@@ -35,6 +36,7 @@ public abstract class BaseCommon
         splashPromotionActions = new SplashPromotionActions(driver);
         welcomePageActions = new WelcomePageActions(driver);
         homePageActions = new HomePageActions(driver);
+        menuPageActions = new MenuPageActions(driver);
     }
 
     [OneTimeTearDown]

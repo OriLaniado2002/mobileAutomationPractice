@@ -1,4 +1,5 @@
 using OpenQA.Selenium.Appium.Android;
+using OpenQA.Selenium.Appium;
 
 public class SettingsPageActions : SettingsPage
 {
@@ -8,4 +9,6 @@ public class SettingsPageActions : SettingsPage
     {
         this.driver = driver;
     }
+
+    public void ClickSettingsPageBackButton() => SettingsPageBackBtn.Click();
 }

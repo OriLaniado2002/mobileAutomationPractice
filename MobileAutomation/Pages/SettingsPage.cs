@@ -1,4 +1,6 @@
 using OpenQA.Selenium.Appium.Android;
+using OpenQA.Selenium.Appium;
+using OpenQA.Selenium;
 
 public class SettingsPage
 {
@@ -8,4 +10,6 @@ public class SettingsPage
     {
         this.driver = driver;
     }
+
+    public IWebElement SettingsPageBackBtn => driver.FindElement(By.XPath("//android.widget.Button"));
 }

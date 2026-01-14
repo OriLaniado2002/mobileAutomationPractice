@@ -55,4 +55,14 @@ public class HomePageActions : HomePage
             Assert.Pass();
         }
     }
+
+    public void ClickHomepageFooterButton() => HomepageFooterBtn.Click();
+
+    public void ClickMedicalFileFooterButton() => MedicalFileFooterBtn.Click();
+
+    public void ClickAllActionsFooterButton() => AllActionsFooterBtn.Click();
+
+    public void ClickSearchFooterButton() => SearchFooterBtn.Click();
+
+    public void ClickMenuFooterButton() => MenuFooterBtn.Click();
 }
