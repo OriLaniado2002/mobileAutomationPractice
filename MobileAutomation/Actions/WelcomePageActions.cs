@@ -3,7 +3,6 @@ using OpenQA.Selenium.Appium.Android;
 public class WelcomePageActions : WelcomePage
 {
     private BaseActions baseActions;
-
     protected AndroidDriver driver;
 
     public WelcomePageActions(AndroidDriver driver) : base (driver)

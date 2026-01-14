@@ -11,8 +11,9 @@ public class LoginPageTests : BaseLoginPage
         baseActions.ExplicitWaitByXPath("//android.widget.Button");
         splashPromotionActions.ClickPromotionEntryButton();
         baseActions.ExplicitWaitById("com.ideomobile.maccabi:id/et_id_input");
-        //loginPageActions.ClickUserIdTextField();
         loginPageActions.EnterUserId("927");
         loginPageActions.ClickSendCodeViaSMS();
+        homePageActions.SkipFirstLoginWalkthroughIfDisplayed();
+        homePageActions.IsHomepageFooterButtonDisplayed();
     }
 }
